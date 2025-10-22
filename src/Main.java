@@ -4,9 +4,7 @@ import java.time.LocalDate;
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void leapYear(int year) {
-        LocalDate yearNow = LocalDate.of(2021,1,1);
-        boolean isLeapYear = yearNow.isLeapYear();
-        if (isLeapYear) {
+        if (year % 4 ==0 && year % 100!=0 || year % 400 == 0) {
             System.out.println("Leap Year");
         } else {
             System.out.println("Not Leap Year");
@@ -48,7 +46,7 @@ public class Main {
 
     public static void main(String[] args) {
         System.out.println("Task 1");
-        leapYear(2015);
+        leapYear(2021);
         System.out.println("Task 2");
         deviseYear(2015, 1);
         System.out.println("Task 3");
