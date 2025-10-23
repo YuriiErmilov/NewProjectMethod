@@ -10,25 +10,6 @@ public class Main {
             System.out.println("Not Leap Year");
         }
     }
-
-    public static void deviseYear(int deviseYear, int clientOS) {
-        int currentYear = LocalDate.now().getYear();
-        String message;
-
-        if (currentYear > deviseYear) {
-            message = "Установите облегченную версию приложеня для ";
-        } else {
-            message =  "Установите версию приложения для ";
-        }
-
-        if (clientOS == 0) {
-            message += "iOS по ссылке";
-        } else {
-            message += "Android по ссылке";
-        }
-        System.out.println(message);
-    }
-
     public static void deliveryDistance (int deliveryDistance) {
         int days = 1;
         if (deliveryDistance < 20) {
@@ -48,9 +29,11 @@ public class Main {
         System.out.println("Task 1");
         leapYear(2021);
         System.out.println("Task 2");
-        deviseYear(2015, 1);
         System.out.println("Task 3");
         deliveryDistance(95);
+
+
+
 
     }
 }
